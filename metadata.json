@@ -1,0 +1,6 @@
+{
+  "name": "Persona Creator",
+  "description": "一个个性化的角色形象创建器，支持昵称、专业、MBTI和技能标签的自定义展示。A personalized persona creator supporting customization and display of nickname, major, MBTI, and skill tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
